@@ -1,7 +1,7 @@
 # RFC: Pascal (GP102) mediated vGPU via a published paravirt protocol (nvpv)
 
 Submitted on behalf of Entropy Softworks, Inc. Contact: opensource@entropysoftworks.com.
-Discussion: see the RFC issue in nvdriver/nvdriver that links to this directory.
+Discussion: https://github.com/nvdriver/nvdriver/issues/754
 
 ## Summary
 
