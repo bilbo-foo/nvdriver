@@ -13,6 +13,9 @@ workspace = true
 # `nvidia_rs.ko`) so production and kernel builds pay zero global state,
 # atomics, cacheline contention, or stack overhead.
 note-ring = []
+# `rmapi::vgpu::host_rm::fake::FakeHostRm` and the conformance suite, for host-side
+# tests of code built on `HostRm` (needs `std`; never in `nvidia_rs.ko`).
+host-rm-fake = []
 
 [dependencies]
 nv-rs-abi = { path = "../common/abi" }

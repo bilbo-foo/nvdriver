@@ -8,6 +8,11 @@ license = "MIT"
 rust-version = "1.100"
 version = "0.1.0"
 
+# `--cfg nv_rs_host_rm_conformance` builds the `HostRm` conformance suite into a test-only
+# kernel module (RFC #754, suite (b)).
+[workspace.lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(nv_rs_host_rm_conformance)'] }
+
 # Edition 2024 makes clippy suggest let chains for every nested `if`; keep the migration behavior-neutral.
 [workspace.lints.clippy]
 collapsible_if = "allow"

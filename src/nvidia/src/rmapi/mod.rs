@@ -44,6 +44,7 @@ pub mod slab;
 pub mod status;
 pub mod system;
 pub mod vaspace;
+pub mod vgpu;
 
 #[cfg(test)]
 mod channel_oracle_tests;
