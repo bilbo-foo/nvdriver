@@ -74,9 +74,13 @@
 //! state (E-1). "Unit" means a scheduling unit: a TSG, or a channel without an explicit
 //! TSG (H7-R8).
 
+#[cfg(any(test, nv_rs_host_rm_conformance, feature = "host-rm-fake"))]
+pub mod conformance;
 pub mod consts;
 #[cfg(any(test, feature = "host-rm-fake"))]
 pub mod fake;
+#[cfg(test)]
+mod tests;
 
 use core::num::NonZeroU64;
 pub use nv_rs_abi::NvStatus;
