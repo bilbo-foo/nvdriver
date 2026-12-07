@@ -75,6 +75,8 @@
 //! TSG (H7-R8).
 
 pub mod consts;
+#[cfg(any(test, feature = "host-rm-fake"))]
+pub mod fake;
 
 use core::num::NonZeroU64;
 pub use nv_rs_abi::NvStatus;
